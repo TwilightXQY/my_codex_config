@@ -1,0 +1,4 @@
+interface:
+  display_name: "IEEE Citation Export"
+  short_description: "Export IEEE citations or send them to Zotero"
+  default_prompt: "Use $ieee-export to save a selected IEEE paper citation as BibTeX."

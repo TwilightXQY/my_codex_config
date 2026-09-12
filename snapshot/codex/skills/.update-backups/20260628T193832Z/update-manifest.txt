@@ -1,0 +1,26 @@
+timestamp=20260628T193832Z
+sources:
+  heygen-com/hyperframes=9983f37c13dc7d8fbd35da21e88229e3500cee9a
+  luwill/research-skills=269b448fe918f910a23e09e74fede45dc5d78f10
+updated paper-slide-deck from /private/tmp/skill-update-audit-20260628T193456Z/research-skills/paper-slide-deck
+updated research-proposal from /private/tmp/skill-update-audit-20260628T193456Z/research-skills/research-proposal
+updated medical-imaging-review from /private/tmp/skill-update-audit-20260628T193456Z/research-skills/medical-imaging-review
+updated embedded-captions from /private/tmp/skill-update.ztm5AV/hyperframes/skills/embedded-captions
+updated faceless-explainer from /private/tmp/skill-update.ztm5AV/hyperframes/skills/faceless-explainer
+updated general-video from /private/tmp/skill-update.ztm5AV/hyperframes/skills/general-video
+updated hyperframes from /private/tmp/skill-update.ztm5AV/hyperframes/skills/hyperframes
+updated hyperframes-animation from /private/tmp/skill-update.ztm5AV/hyperframes/skills/hyperframes-animation
+updated hyperframes-cli from /private/tmp/skill-update.ztm5AV/hyperframes/skills/hyperframes-cli
+updated hyperframes-core from /private/tmp/skill-update.ztm5AV/hyperframes/skills/hyperframes-core
+updated hyperframes-creative from /private/tmp/skill-update.ztm5AV/hyperframes/skills/hyperframes-creative
+updated hyperframes-media from /private/tmp/skill-update.ztm5AV/hyperframes/skills/hyperframes-media
+updated hyperframes-registry from /private/tmp/skill-update.ztm5AV/hyperframes/skills/hyperframes-registry
+updated media-use from /private/tmp/skill-update.ztm5AV/hyperframes/skills/media-use
+updated motion-graphics from /private/tmp/skill-update.ztm5AV/hyperframes/skills/motion-graphics
+updated music-to-video from /private/tmp/skill-update.ztm5AV/hyperframes/skills/music-to-video
+updated pr-to-video from /private/tmp/skill-update.ztm5AV/hyperframes/skills/pr-to-video
+updated product-launch-video from /private/tmp/skill-update.ztm5AV/hyperframes/skills/product-launch-video
+updated remotion-to-hyperframes from /private/tmp/skill-update.ztm5AV/hyperframes/skills/remotion-to-hyperframes
+updated slideshow from /private/tmp/skill-update.ztm5AV/hyperframes/skills/slideshow
+updated talking-head-recut from /private/tmp/skill-update.ztm5AV/hyperframes/skills/talking-head-recut
+updated website-to-video from /private/tmp/skill-update.ztm5AV/hyperframes/skills/website-to-video

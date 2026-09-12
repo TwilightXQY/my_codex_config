@@ -1,0 +1,4 @@
+interface:
+  display_name: "IEEE Results Navigation"
+  short_description: "Navigate IEEE Xplore results and sorting"
+  default_prompt: "Use $ieee-navigate-pages to show the next IEEE Xplore result page."

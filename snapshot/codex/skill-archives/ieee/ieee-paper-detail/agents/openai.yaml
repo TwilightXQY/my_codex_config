@@ -1,0 +1,4 @@
+interface:
+  display_name: "IEEE Paper Detail"
+  short_description: "Extract full IEEE Xplore paper metadata"
+  default_prompt: "Use $ieee-paper-detail to inspect IEEE article 8876906."

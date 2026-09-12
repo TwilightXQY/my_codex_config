@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Slide Deck"
+  short_description: "Turn papers and notes into polished slide decks"
+  default_prompt: "Use $paper-slide-deck to turn an academic paper or outline into a slide deck with figures and export steps."

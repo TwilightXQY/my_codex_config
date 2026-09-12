@@ -1,0 +1,4 @@
+interface:
+  display_name: "IEEE Xplore Search"
+  short_description: "Search IEEE Xplore papers by keywords"
+  default_prompt: "Use $ieee-search to find papers about robust control."

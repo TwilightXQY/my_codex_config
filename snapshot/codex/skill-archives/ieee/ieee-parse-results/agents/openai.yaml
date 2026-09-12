@@ -1,0 +1,7 @@
+interface:
+  display_name: "IEEE Parse Results"
+  short_description: "Extract structured IEEE Xplore result data"
+  default_prompt: "Use $ieee-parse-results to read the current IEEE Xplore results page."
+
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanizer"
+  short_description: "Humanize English prose and remove AI-style patterns."
+  default_prompt: "Use $humanizer to rewrite the following English text so it sounds natural while preserving the original meaning."

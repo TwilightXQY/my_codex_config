@@ -1,0 +1,4 @@
+interface:
+  display_name: "IEEE Journal Browse"
+  short_description: "Browse IEEE journals and conference issues"
+  default_prompt: "Use $ieee-journal-browse to browse IEEE TPAMI."

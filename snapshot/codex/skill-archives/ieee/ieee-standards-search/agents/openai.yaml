@@ -1,0 +1,4 @@
+interface:
+  display_name: "IEEE Standards Search"
+  short_description: "Search the IEEE standards catalog"
+  default_prompt: "Use $ieee-standards-search to find IEEE standards on high-voltage testing."

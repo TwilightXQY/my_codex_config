@@ -1,0 +1,38 @@
+timestamp=20260628T190720Z
+sources:
+  heygen-com/hyperframes=fc0f8c315102812a9629bcdeec09f75e26027da2
+  lewislulu/html-ppt-skill=f3a8435d3901697d5ac5e64d356c933637e43107
+  blader/humanizer=9600f2b7241cb4eed6ad803abee5ea01d67fe8e4
+  op7418/Humanizer-zh=91f3d394db8419c20d67ebe22a96cf8fee0a404b
+updated html-ppt-skill from /private/tmp/skill-update.ztm5AV/html-ppt-skill
+updated humanizer from /private/tmp/skill-update.ztm5AV/humanizer
+updated humanizer-zh from /private/tmp/skill-update.ztm5AV/Humanizer-zh
+updated embedded-captions from /private/tmp/skill-update.ztm5AV/hyperframes/skills/embedded-captions
+updated faceless-explainer from /private/tmp/skill-update.ztm5AV/hyperframes/skills/faceless-explainer
+updated general-video from /private/tmp/skill-update.ztm5AV/hyperframes/skills/general-video
+updated hyperframes from /private/tmp/skill-update.ztm5AV/hyperframes/skills/hyperframes
+updated hyperframes-animation from /private/tmp/skill-update.ztm5AV/hyperframes/skills/hyperframes-animation
+updated hyperframes-cli from /private/tmp/skill-update.ztm5AV/hyperframes/skills/hyperframes-cli
+updated hyperframes-core from /private/tmp/skill-update.ztm5AV/hyperframes/skills/hyperframes-core
+updated hyperframes-creative from /private/tmp/skill-update.ztm5AV/hyperframes/skills/hyperframes-creative
+updated hyperframes-media from /private/tmp/skill-update.ztm5AV/hyperframes/skills/hyperframes-media
+updated hyperframes-registry from /private/tmp/skill-update.ztm5AV/hyperframes/skills/hyperframes-registry
+updated media-use from /private/tmp/skill-update.ztm5AV/hyperframes/skills/media-use
+updated motion-graphics from /private/tmp/skill-update.ztm5AV/hyperframes/skills/motion-graphics
+updated music-to-video from /private/tmp/skill-update.ztm5AV/hyperframes/skills/music-to-video
+updated pr-to-video from /private/tmp/skill-update.ztm5AV/hyperframes/skills/pr-to-video
+updated product-launch-video from /private/tmp/skill-update.ztm5AV/hyperframes/skills/product-launch-video
+updated remotion-to-hyperframes from /private/tmp/skill-update.ztm5AV/hyperframes/skills/remotion-to-hyperframes
+updated slideshow from /private/tmp/skill-update.ztm5AV/hyperframes/skills/slideshow
+updated talking-head-recut from /private/tmp/skill-update.ztm5AV/hyperframes/skills/talking-head-recut
+updated website-to-video from /private/tmp/skill-update.ztm5AV/hyperframes/skills/website-to-video
+archived legacy animejs
+archived legacy css-animations
+archived legacy gsap
+archived legacy lottie
+archived legacy tailwind
+archived legacy three
+archived legacy typegpu
+archived legacy waapi
+archived legacy contribute-catalog
+archived legacy website-to-hyperframes

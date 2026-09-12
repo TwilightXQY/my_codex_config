@@ -1,0 +1,7 @@
+interface:
+  display_name: "IEEE PDF Download"
+  short_description: "Download accessible IEEE Xplore paper PDFs"
+  default_prompt: "Use $ieee-download to download the accessible PDF for article 8876906."
+
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,4 @@
+timestamp=20260628T201143Z
+added archived skills from Arcadia-1/analog-circuit-skills@cf1066edb0dc8a7eb78914ecf29b081261e91421: five_transistor_ota two_stage_opamp
+updated /Users/dieinthesea/.codex/skills/ic-eda-flow/references/routing-map.md
+wrote /Users/dieinthesea/.codex/SKILL_SOURCES.md

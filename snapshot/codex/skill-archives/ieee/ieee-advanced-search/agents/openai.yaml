@@ -1,0 +1,4 @@
+interface:
+  display_name: "IEEE Advanced Search"
+  short_description: "Run filtered IEEE Xplore paper searches"
+  default_prompt: "Use $ieee-advanced-search to find recent papers by a named author."

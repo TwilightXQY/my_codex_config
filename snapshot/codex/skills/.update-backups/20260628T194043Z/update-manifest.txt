@@ -1,0 +1,16 @@
+timestamp=20260628T194043Z
+ic-eda archive sources:
+  Arcadia-1/analog-circuit-skills=cf1066edb0dc8a7eb78914ecf29b081261e91421
+  Arcadia-1/gmoverid-skill=462af7e1f8e3b8bb3ac9aad988ef3da7db577db8
+  Arcadia-1/veriloga-skills=b9619ef53608ac51cf6a7fd71db287cdc9ecd277
+  Arcadia-1/sar-adc-skills=27de09a34ea3ec6feb2ee2797d32dc673d35d1ad
+updated archive comparator from /private/tmp/ic-eda-skill-audit-20260628T193949Z/analog-circuit-skills/comparator
+updated archive bootstrap_switch from /private/tmp/ic-eda-skill-audit-20260628T193949Z/analog-circuit-skills/bootstrap_switch
+updated archive LDO from /private/tmp/ic-eda-skill-audit-20260628T193949Z/analog-circuit-skills/LDO
+updated archive gmoverid from /private/tmp/ic-eda-skill-audit-20260628T193949Z/gmoverid-skill/gmoverid
+updated archive transistor-models from /private/tmp/ic-eda-skill-audit-20260628T193949Z/gmoverid-skill/transistor-models
+updated archive ngspice from /private/tmp/ic-eda-skill-audit-20260628T193949Z/gmoverid-skill/ngspice
+updated archive veriloga from /private/tmp/ic-eda-skill-audit-20260628T193949Z/veriloga-skills/veriloga
+updated archive openvaf from /private/tmp/ic-eda-skill-audit-20260628T193949Z/veriloga-skills/openvaf
+updated archive evas-sim from /private/tmp/ic-eda-skill-audit-20260628T193949Z/veriloga-skills/evas-sim
+updated archive sar-adc-skill from /private/tmp/ic-eda-skill-audit-20260628T193949Z/sar-adc-skills/sar-adc-skill

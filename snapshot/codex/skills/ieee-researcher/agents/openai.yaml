@@ -1,0 +1,4 @@
+interface:
+  display_name: "IEEE Researcher"
+  short_description: "Coordinate IEEE literature and standards research"
+  default_prompt: "Use $ieee-researcher to find, inspect, and export IEEE papers on a topic."

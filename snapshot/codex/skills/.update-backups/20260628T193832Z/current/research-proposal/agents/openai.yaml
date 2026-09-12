@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Proposal"
+  short_description: "Draft PhD research proposals with literature support"
+  default_prompt: "Use $research-proposal to create a PhD research proposal from a topic, field, and target language."
